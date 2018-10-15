@@ -53,3 +53,17 @@
 
 ### 지정한 페이지로 웹 문서를 이동시키는 response 객체의 메소드
 - sendRedirect(String location)
+
+### JSP 에서 사용하는 내장 객체
+- request, response
+- out
+- pageContext
+- application
+- session
+- config
+- page
+- exception
+
+### JSP action tag 의 include 와 directive tag 의 include 의 차이
+- directive tag 는 페이지의 특정 영역에 다른 문서를 포함
+- jsp action tag 는 현재 페이지에 다른 페이지를 포함
