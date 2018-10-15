@@ -32,7 +32,7 @@
 - webapps
 
 ### jsp의 내장 객체 중 scope와 관련 있는 내장 객체를 언급하고 scope가 짧은 순으로 나열
-- page ?? pageContext ??
+- pageContext
 - request
 - session
 - application
