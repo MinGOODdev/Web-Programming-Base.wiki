@@ -1,5 +1,5 @@
 ### JSP / Servlet Container 란
-- 클라이언트
+- ..
 
 ### JSP 의 풀네임
 - Java Server Pages
